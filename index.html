@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHAP Healthcare Funding Sources Toolkit</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7faf8;
+      color: #073b2a;
+    }
+
+    header {
+      background: #004225;
+      color: white;
+      padding: 18px 28px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav {
+      margin-top: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 4px;
+      padding: 8px 12px;
+      border: 1px solid white;
+      border-radius: 20px;
+      display: inline-block;
+      font-size: 14px;
+    }
+
+    section {
+      max-width: 1200px;
+      margin: 32px auto;
+      padding: 0 18px;
+    }
+
+    h2 {
+      color: #004225;
+      border-left: 8px solid #004225;
+      padding-left: 12px;
+    }
+
+    img {
+      width: 100%;
+      height: auto;
+      border: 1px solid #d6e5dc;
+      border-radius: 12px;
+      background: white;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    }
+
+    .toplink {
+      display: block;
+      margin-top: 10px;
+      color: #004225;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      background: #004225;
+      color: white;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="passwordScreen" style="position:fixed; top:0; left:0; width:100%; height:100%; background:#f7faf8; display:flex; justify-content:center; align-items:center; z-index:9999;">
+
+  <div style="background:white; padding:40px; border-radius:15px; width:420px; text-align:center; box-shadow:0 0 20px rgba(0,0,0,0.2);">
+
+    <h2 style="color:#004225;">PHAP Healthcare Funding Sources Toolkit</h2>
+
+    <p>This resource is intended for PHAP and PHAP Member Companies only.</p>
+
+    <input
+      type="password"
+      id="password"
+      placeholder="Enter Password"
+      style="width:90%; padding:12px; margin-top:15px; font-size:16px;">
+
+    <br><br>
+
+    <button
+      onclick="checkPassword()"
+      style="background:#004225; color:white; border:none; padding:12px 30px; font-size:16px; border-radius:8px; cursor:pointer;">
+      Enter
+    </button>
+
+    <p id="error" style="color:red; display:none; margin-top:15px;">
+      Incorrect password.
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+function checkPassword() {
+    var password = document.getElementById("password").value;
+
+    if(password === "PHAP2026"){
+        document.getElementById("passwordScreen").style.display = "none";
+    } else {
+        document.getElementById("error").style.display = "block";
+    }
+}
+</script>
+
+<header id="top">
+  <h1>PHAP Healthcare Funding Sources Toolkit</h1>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#general">General Benefits</a>
+    <a href="#zbenefits">Z Benefits</a>
+    <a href="#yakap">YAKAP</a>
+    <a href="#gamot">GAMOT</a>
+    <a href="#doh">DOH</a>
+    <a href="#maifip">MAIFIP</a>
+    <a href="#caf">CAF</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#supplements">Supplements</a>
+  </nav>
+</header>
+
+<section id="overview">
+  <h2>Overview</h2>
+  <img src="images/Page 1_Overview- Healthcare Funding Sources in the Philippines.png" alt="Healthcare Funding Sources Overview">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="general">
+  <h2>1. PhilHealth General Benefits</h2>
+  <img src="images/Page 2_PhilHealth General Benefits.png" alt="PhilHealth General Benefits">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="zbenefits">
+  <h2>2. PhilHealth Z Benefits</h2>
+  <img src="images/Page 3_PhilHealth Z Packages.png" alt="PhilHealth Z Benefits">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="yakap">
+  <h2>3. PhilHealth YAKAP</h2>
+  <img src="images/Page 4_PhilHealth Yakap.png" alt="PhilHealth YAKAP">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="gamot">
+  <h2>4. PhilHealth GAMOT</h2>
+  <img src="images/Page 5_PhilHealth GAMOT.png" alt="PhilHealth GAMOT">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="doh">
+  <h2>5. Department of Health Central Procurement</h2>
+  <img src="images/Page 6_DOH Central Procurement.png" alt="DOH Central Procurement">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="maifip">
+  <h2>6. MAIFIP</h2>
+  <img src="images/Page 7_MAIFIP.png" alt="MAIFIP">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="caf">
+  <h2>7. Cancer Assistance Fund</h2>
+  <img src="images/Page 8_CAF.png" alt="Cancer Assistance Fund">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="roadmap">
+  <h2>How Healthcare Funding Sources Work Together</h2>
+  <img src="images/Page 9_How Healthcare Funding Sources Work Together.png" alt="Healthcare Funding Roadmap">
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<section id="supplements">
+  <h2>Supplemental Resources</h2>
+
+  <h3>Complete PhilHealth Z Benefits Package List</h3>
+  <img src="images/Page 10_Complete PhilHealth Benefit Z Packages List.png" alt="Complete PhilHealth Z Benefits Package List">
+
+  <h3>Complete PhilHealth GAMOT List</h3>
+  <img src="images/Page 11_Complete PhilHealth GAMOT List.png" alt="Complete PhilHealth GAMOT List">
+
+  <h3>CAF Access Sites</h3>
+  <img src="images/Page 12_CAF Access Sites_Consolidated.png" alt="CAF Access Sites">
+
+  <a class="toplink" href="#top">Back to top</a>
+</section>
+
+<footer>
+  This material is prepared by PHAP and is intended solely for the use of PHAP and PHAP member companies. Not for public distribution.
+</footer>
+
+</body>
+</html>
