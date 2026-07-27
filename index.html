@@ -94,6 +94,36 @@
       text-decoration: underline;
     }
 
+    .resource-button {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 12px 20px;
+      background: #004225;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    }
+
+    .resource-button:hover {
+      background: #075b37;
+    }
+
+    .clickable-image {
+      display: block;
+      text-decoration: none;
+    }
+
+    .clickable-image img {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .clickable-image:hover img {
+      transform: translateY(-2px);
+      box-shadow: 0 7px 20px rgba(0, 0, 0, 0.14);
+    }
+
     footer {
       text-align: center;
       padding: 24px;
@@ -360,10 +390,29 @@
   <section id="pndf">
     <h2>Philippine National Drug Formulary</h2>
 
-    <img
-      src="Images/Page 13_Philippine National Drug Formulary.png"
-      alt="Philippine National Drug Formulary"
-    />
+    <a
+      class="clickable-image"
+      href="https://pndf.doh.gov.ph/news"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Open the DOH Philippine National Drug Formulary website"
+    >
+      <img
+        src="Images/Page 13_Philippine National Drug Formulary.png"
+        alt="Philippine National Drug Formulary — click to open the DOH PNDF website"
+      />
+    </a>
+
+    <a
+      class="resource-button"
+      href="https://pndf.doh.gov.ph/news"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Visit the DOH PNDF Website
+    </a>
+
+    <br />
 
     <a class="toplink" href="#top">Back to top</a>
   </section>
